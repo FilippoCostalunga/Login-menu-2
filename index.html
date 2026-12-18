@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <script src="script.js" defer></script>
+
+    <title>Login Menu</title>
+</head>
+<body>
+    <main>
+        <section>
+            <div class="titles">
+                <img src="images/sun-logo.svg" alt="">
+                <h1>Welcome back!</h1>
+                <p>Sign in to access your guided meditations, daily practices, and personal journey</p>
+            </div>
+            <form>
+                <div class="email-box">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" placeholder="Enter your email" required>
+                </div>
+                <div class="password-box">
+                    <label for="password">Password</label>
+                    <input id="password" type="password" placeholder="••••••••" required>
+                    <button class="eye" type="button" id="toggle-password" aria-label="Show password"></button>
+                </div>
+                <div class="remember">
+                    <div>
+                        <input type="checkbox" class="remember" id="remember">
+                        <label class="remember-label" for="remember">Remember me</label>
+                    </div>
+                    <a href="#">Forgot password?</a>
+                </div>
+                <button type="submit" class="submit">Log in</button>
+            </form>
+
+            <p class="or">Or</p>
+            
+            <a href="#" class="sign-in">
+                <img src="images/google-logo.svg" alt="">
+                Sign in with Google
+            </a>
+
+            <footer>
+                <p>Don't have an account? <a href="#">Sign Up</a></p>
+            </footer>
+        </section>
+    </main>
+</body>
+</html>
