@@ -31,7 +31,7 @@ section {
     display: flex;
     flex-direction: column;
     max-width: 500px;
-    width: min (500px, 92%);
+    width: min(500px, 92%);
     min-height: 85vh;
     align-items: center;
 
